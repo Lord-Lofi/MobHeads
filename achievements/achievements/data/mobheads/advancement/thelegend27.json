@@ -712,6 +712,9 @@
     },
     "sulfur_cube": {
       "trigger": "minecraft:impossible"
+    },
+    "frostbite": {
+      "trigger": "minecraft:impossible"
     }
   },
   "rewards": {
@@ -1418,6 +1421,9 @@
     ],
     [
       "sulfur_cube"
+    ],
+    [
+      "frostbite"
     ]
   ],
   "parent": "mobheads:root"

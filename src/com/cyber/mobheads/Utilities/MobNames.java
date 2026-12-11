@@ -266,6 +266,7 @@ public enum MobNames {
 
 	//26.x new mobs
 	Sulfur_Cube,
+	Frostbite,
 
 	//These are the invalid cats. Still have to load them:
 	Black_Cat,
@@ -349,6 +350,7 @@ public enum MobNames {
 		HEADS.put(EntityType.ZOMBIE_NAUTILUS, entity -> getZombieNautilusName((ZombieNautilus) entity));
 		HEADS.put(EntityType.PARCHED, entity -> Parched);
 		HEADS.put(EntityType.SULFUR_CUBE, entity -> Sulfur_Cube);
+		HEADS.put(EntityType.FROSTBITE, entity -> Frostbite);
 		HEADS.put(EntityType.STRAY, entity -> Stray);
 		HEADS.put(EntityType.TURTLE, entity -> Turtle);
 		HEADS.put(EntityType.VEX, entity -> Vex);

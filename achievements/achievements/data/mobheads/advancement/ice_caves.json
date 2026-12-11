@@ -1,0 +1,34 @@
+{
+  "display": {
+    "description": {
+      "text": "Obtain all ice cave mob heads",
+      "color": "white"
+    },
+    "title": {
+      "text": "Brain Freeze",
+      "color": "aqua"
+    },
+    "icon": {
+      "id": "packed_ice"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "frostbite": {
+      "trigger": "minecraft:impossible"
+    },
+    "stray": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {},
+  "requirements": [
+    [
+      "frostbite"
+    ],
+    [
+      "stray"
+    ]
+  ],
+  "parent": "mobheads:firstmobhead"
+}
