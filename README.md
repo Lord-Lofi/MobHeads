@@ -117,6 +117,7 @@ Enderman
 Endermite
 Ender_Dragon
 Evoker
+Frostbite
 Ghast
 Giant
 Glow_Squid
@@ -373,4 +374,4 @@ Pufferfish
 
 - [CyberDrain](https://www.spigotmc.org/resources/ultimate-mob-heads-fork.70019/) — original plugin
 - fahlur — intermediate fork
-- Lord-Lofi — this fork (Paper 1.21.11 support, new mobs, advancement system, variant-aware drops)
+- Lord-Lofi — this fork (Paper 1.21.11 and 26.x support, new mobs, advancement system, variant-aware drops)
