@@ -7,7 +7,7 @@
 #Only change the values. If you change any of the variable names, the plugin might not work correctly.
 
 #Used by the plugin to update this file automatically when you install a new version. Do not change it.
-config_version: 8
+config_version: 9
 
 #A few general settings
 
@@ -558,6 +558,19 @@ ListOfMobs:
       - "mobheads:thelegend27 sulfur_cube"
       - "mobheads:cubes sulfur_cube"
       - "mobheads:sulfur_caves sulfur_cube"
+  Frostbite:
+    dropChance: DEFAULT
+    lootingBonus: DEFAULT
+    dropOnChargedCreeperDeath: true
+    broadcastMessage: true
+    displayName: "&eFrostbite Head"
+    random_uuid: 927a2011-1dcb-4d08-8ac8-61279f643770
+    textureCode: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWFkYWZlNDMwMjIxNzc0OWE4NWMyOTc1NTgwNGRhYTYyYzA4MWYyZWM3M2IyOTIzZmZlOWNkMTZhODc4MTI0MCJ9fX0=
+    advancements:
+      - "mobheads:firstmobhead first_mob_head"
+      - "mobheads:thelegend27 frostbite"
+      - "mobheads:cold_biome frostbite"
+      - "mobheads:ice_caves frostbite"
   Sniffer:
     dropChance: DEFAULT
     lootingBonus: DEFAULT
@@ -1687,6 +1700,7 @@ ListOfMobs:
       - "mobheads:firstmobhead first_mob_head"
       - "mobheads:thelegend27 stray"
       - "mobheads:cold_biome stray"
+      - "mobheads:ice_caves stray"
   Tropical_Fish:
     dropChance: DEFAULT
     lootingBonus: DEFAULT

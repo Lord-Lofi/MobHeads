@@ -25,6 +25,9 @@
     },
     "derpy_snow_golem": {
       "trigger": "minecraft:impossible"
+    },
+    "frostbite": {
+      "trigger": "minecraft:impossible"
     }
   },
   "rewards": {},
@@ -40,6 +43,9 @@
     ],
     [
       "derpy_snow_golem"
+    ],
+    [
+      "frostbite"
     ]
   ],
   "parent": "mobheads:firstmobhead"
