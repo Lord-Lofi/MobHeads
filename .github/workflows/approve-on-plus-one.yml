@@ -51,6 +51,7 @@ jobs:
           esac
 
           gh pr review "$PR_NUMBER" --approve --body "Approved via 👍 from @$COMMENTER."
+          gh pr merge "$PR_NUMBER" --auto --squash
 
           # On regular comments, react with 🚀 so you can see that it worked.
           # (GitHub has no reactions on reviews; the approval itself shows up in the PR.)
